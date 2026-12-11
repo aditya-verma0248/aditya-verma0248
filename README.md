@@ -21,20 +21,20 @@
 <!-- ABOUT ME SECTION -->
 <h3 align="center">👤 About me</h3>
 
-<img align="right" width="230" src="./assets/about-hands.jpg" alt="Project.exe" />
-
-Hello! I'm **Aditya Verma** (**Zyres**), a cross-platform software developer combining domain knowledge in **jewelry & retail billing** with practical software engineering. I build desktop and mobile applications, vertical SaaS tools, and workflow automations while preparing for my **CA Foundation (Jan 2027)** exams.
+<img align="right" width="220" src="./assets/about-hands.jpg" alt="Project.exe" />
 
 <br/>
 
-<p align="center">
-  💻 Building cross-platform apps with <b>Flutter, React Native & Python</b><br/>
-  🧾 Creator of <b>Jewelbill</b> — Windows desktop retail billing software<br/>
-  📚 Preparing for <b>CA Foundation (Jan 2027)</b> — Accounting, Law, Economics & Quant<br/>
-  ⚡ Focused on <b>Retail SaaS & Small Business Automation</b>
-</p>
+Hello! I'm **Aditya Verma** (**Zyres**), a cross-platform software developer combining domain knowledge in **jewelry & retail billing** with practical software engineering. I build native desktop applications, cross-platform mobile apps, and workflow automations alongside pursuing **CA**.
 
 <br clear="right"/>
+
+<p align="center">
+  💻 Building cross-platform apps with <b>Flutter, React Native & Python</b><br/>
+  🖥️ Developing <b>Native Windows Software</b> & custom retail billing tools<br/>
+  📚 Pursuing <b>CA</b> — Accounting, Business Laws, Economics & Quant<br/>
+  ⚡ Focused on <b>Vertical SaaS & Small Business Automation</b>
+</p>
 
 ---
 
@@ -63,9 +63,9 @@ Hello! I'm **Aditya Verma** (**Zyres**), a cross-platform software developer com
 
 <br/>
 
-* **Jewelbill** — Custom Windows desktop billing and inventory software tailored for jewelry retail operations.
-* **Cross-Platform Apps** — Building responsive Android and desktop applications using Flutter, Dart, and React Native.
-* **Business Automation** — Designing lightweight billing, CRM, and accounting tools for small Indian businesses.
+* **Native Windows Software** — Custom desktop billing, invoicing, and inventory applications built for speed and offline reliability.
+* **Zyres** — Personal developer identity and studio workspace for crafting cross-platform apps, developer utilities, and experimental software tools.
+* **Business Automation** — Lightweight billing, CRM, and accounting workflows tailored for small Indian retail businesses.
 
 <br clear="left"/>
 
