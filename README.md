@@ -11,7 +11,7 @@
   <a href="https://linkedin.com/in/aditya-verma0248" target="_blank">
     <img src="https://img.shields.io/badge/LINKEDIN-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:you@example.com">
+  <a href="mailto:adityaverma0248@gmail.com">
     <img src="https://img.shields.io/badge/EMAIL-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
@@ -21,13 +21,11 @@
 <!-- ABOUT ME SECTION -->
 <h3 align="center">👤 About me</h3>
 
-<img align="right" width="220" src="./assets/about-hands.jpg" alt="Project.exe" />
-
-<br/>
+<img align="right" width="235" src="./assets/about-hands.jpg" alt="Project.exe" />
 
 Hello! I'm **Aditya Verma** (**Zyres**), a cross-platform software developer combining domain knowledge in **jewelry & retail billing** with practical software engineering. I build native desktop applications, cross-platform mobile apps, and workflow automations alongside pursuing **CA**.
 
-<br clear="right"/>
+<br/>
 
 <p align="center">
   💻 Building cross-platform apps with <b>Flutter, React Native & Python</b><br/>
@@ -35,6 +33,8 @@ Hello! I'm **Aditya Verma** (**Zyres**), a cross-platform software developer com
   📚 Pursuing <b>CA</b> — Accounting, Business Laws, Economics & Quant<br/>
   ⚡ Focused on <b>Vertical SaaS & Small Business Automation</b>
 </p>
+
+<br clear="right"/>
 
 ---
 
