@@ -112,9 +112,4 @@ Learn by building · Offline-first · Clean, maintainable code
 
 ---
 
-<p align="center">
-  <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/esc-dark.png" />
-  <img src="assets/esc.png" width="70" alt="esc" />
-</picture>
-</p>
+
