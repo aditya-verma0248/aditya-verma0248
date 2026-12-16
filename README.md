@@ -88,8 +88,8 @@ Learn by building · Offline-first · Clean, maintainable code
 <h2 align="center">Statistics</h2>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=dark&hide_border=true&bg_color=0d1117" alt="Most Used Languages" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=aditya-verma0248&show_icons=true&theme=dark&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=aditya-verma0248&layout=compact&theme=dark&hide_border=true&bg_color=0d1117" alt="Most Used Languages" />
 </p>
 
 <h3 align="center">🔥 Contribution Streak</h3>
