@@ -26,7 +26,7 @@ I build native desktop applications, cross-platform mobile apps, and workflow au
 <p align="center">
 <b>Cross-Platform Developer</b><br/>
 Flutter / Dart / React Native<br/>
-Accounting &amp; Finance student · Persuing CA<br/>
+Accounting &amp; Finance student · Pursuing CA<br/>
 Learn by building · Offline-first · Clean, maintainable code
 </p>
 
