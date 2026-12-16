@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="assets/banner.jpg" alt="Banner" width="260" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
+  <img src="assets/banner.png" width="260" alt="Banner" />
+</picture>
 
 </div>
 
@@ -76,7 +79,10 @@ Learn by building · Offline-first · Clean, maintainable code
       Personal developer identity and studio workspace for crafting cross-platform apps, developer utilities, and experimental software tools.
     </td>
     <td align="center" width="33%">
-      <img src="assets/automation.jpeg" width="110" alt="Business Automation" /><br/><br/>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="assets/automation-dark.png" />
+        <img src="assets/automation.png" width="110" alt="Business Automation" />
+      </picture><br/><br/>
       <b>Business Automation</b><br/>
       Python and Node.js scripts that automate reconciliation, reminders, and reporting for small Indian retail businesses.
     </td>
